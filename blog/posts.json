@@ -96,5 +96,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.4
+  },
+  {
+    "keyword": "best things to do in boston with kids",
+    "title": "Family Trip Guide: Best Things to Do in Boston With Kids",
+    "description": "Compare indoor, outdoor, historic and harbor options to plan the best things to do in Boston with kids, plus how tickets and passes fit a family trip.",
+    "file": "best-things-to-do-in-boston-with-kids.html",
+    "date": "2026-12-18",
+    "archetype": "comparison",
+    "archetype_confidence": 0.55,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.12
   }
 ]
