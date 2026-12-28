@@ -31,3 +31,6 @@ This site publishes buying guides and product recommendations. Some links are af
 - [Terms of Use](https://ticktes.online/terms): Draft terms explaining the ticktes.online information service, third-party bookings, sponsored links and visitor responsibilities.
 - [Affiliate Disclosure](https://ticktes.online/affiliate-disclosure): Learn how ticktes.online uses sponsored affiliate links, including supplied Awin links and GetOut promotional creatives.
 - [Shaheen Arif](https://ticktes.online/author/shaheen-arif/): Shaheen Arif is the founder of getservices.ai and the editor of TicketsOnline, publishing buying guides about passes, tickets and recreation experiences in
+
+## UAE and Saudi Arabia
+- [Dubai and Abu Dhabi tickets](https://ticktes.online/uae): passes, attractions and booking tips
