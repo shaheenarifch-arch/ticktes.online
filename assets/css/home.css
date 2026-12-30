@@ -130,7 +130,12 @@ mask:radial-gradient(circle 11px at 0 0,#0000 97%,#000 100%) left top/51% 51% no
 .ask h2{margin:0;font-size:clamp(31px,4.4vw,58px);line-height:1;font-stretch:88%}
 .faq details{border-bottom:2px solid var(--ink);padding:18px 0}.faq details:first-child{border-top:2px solid var(--ink)}.faq summary{font-weight:700;font-size:19px}.faq p{color:var(--soft);margin:10px 0 0}
 .newsletter{border-radius:0;background:var(--ink);padding:clamp(34px,6vw,76px) 22px}.newsletter button{border-radius:0;background:var(--foil);color:var(--ink);font-weight:700;min-height:50px;cursor:pointer}.newsletter input{border-radius:0;min-height:50px;font-size:17px;color:var(--ink);background:#fff}
-.footer{background:var(--ink)}.footer a.brand{display:flex;color:#fff;font-size:21px}.footer a,.footer-bottom{font-size:15px;color:#d5d1ea}.footer h3{font-size:18px;font-stretch:85%}
+.footer{background:var(--ink)}.footer a.brand{display:flex;color:#fff;font-size:21px}.footer a,.footer-bottom{font-size:15px;color:#d5d1ea}.footer h3{margin:0 0 14px;font-size:20px;line-height:28px;font-stretch:85%}
+.footer a.brand{margin:0 0 14px;line-height:28px}.footer-grid p{margin:0 0 14px;max-width:30em;color:#d5d1ea}
+.footer .disclosure{margin-top:40px;padding:26px 0 0;border:0;border-top:3px dotted #6c6496;border-radius:0;background:none;color:#d5d1ea;font-size:15px}.footer .disclosure strong{color:#fff}
+.footer-bottom{margin-top:26px;padding-top:0;border:0}.footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}.footer a:focus-visible{outline-color:#fff}
+.footer .gs-social{margin-top:14px;font-size:15px!important;color:#d5d1ea}.footer .gs-social span{opacity:1!important}.footer .gs-social a{display:inline;margin:0}.footer .gs-social a[aria-label]{padding:8px 2px}
+.footer .sister-sites{border-top:3px dotted #6c6496!important;margin-top:24px!important;padding-top:22px!important;font-size:15px!important;color:#d5d1ea}.footer .sister-sites span{opacity:1!important}
 body #amazon-picks{border:0;border-radius:0;padding:0 20px;max-width:1280px;margin:clamp(60px,8vw,112px) auto}
 body #amazon-picks .amz-card,body #amazon-picks .amz-img{border-radius:0}
 
@@ -152,3 +157,19 @@ body #amazon-picks .amz-card,body #amazon-picks .amz-img{border-radius:0}
 .city-grid,.cols,.cols.four,.promo-grid{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* travel partners: three joined tickets */
+.trip{padding-top:0}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.trio article{display:flex;flex-direction:column;padding:38px 32px 34px;background:#1b34d8;color:#fff;
+-webkit-mask:radial-gradient(circle 14px at 0 0,#0000 97%,#000 100%) left top/51% 51% no-repeat,radial-gradient(circle 14px at 100% 0,#0000 97%,#000 100%) right top/51% 51% no-repeat,radial-gradient(circle 14px at 0 100%,#0000 97%,#000 100%) left bottom/51% 51% no-repeat,radial-gradient(circle 14px at 100% 100%,#0000 97%,#000 100%) right bottom/51% 51% no-repeat;
+mask:radial-gradient(circle 14px at 0 0,#0000 97%,#000 100%) left top/51% 51% no-repeat,radial-gradient(circle 14px at 100% 0,#0000 97%,#000 100%) right top/51% 51% no-repeat,radial-gradient(circle 14px at 0 100%,#0000 97%,#000 100%) left bottom/51% 51% no-repeat,radial-gradient(circle 14px at 100% 100%,#0000 97%,#000 100%) right bottom/51% 51% no-repeat}
+.trio article+article{border-left:3px dotted #fff}
+.trio article:nth-of-type(2){background:#ffa6c4;color:var(--ink)}.trio article:nth-of-type(3){background:#ff7a2e;color:var(--ink)}
+.trio h3{margin:0 0 14px;font-size:clamp(34px,3.6vw,50px);line-height:1;font-stretch:80%}.trio p{margin:0 0 26px}
+.trio div{display:grid;gap:10px;margin-top:auto}.trio .button{text-align:center}.trio :focus-visible{outline-color:currentColor}
+.fine{margin:18px 0 0;color:var(--soft);font-size:15px}.fine a{text-decoration:underline}
+.studio{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 40px;align-items:center;margin-top:44px;padding:32px;background:var(--violet);color:#fff}
+.studio h3{margin:0 0 6px;font-size:26px;line-height:1.1;font-stretch:84%}.studio p{margin:0;max-width:44em}.studio .button{background:#fff;color:var(--ink)}.studio .button:hover{background:var(--ink);color:#fff}
+.chambelli-store{padding-bottom:clamp(48px,6vw,84px)}
+@media(max-width:950px){.trio{grid-template-columns:minmax(0,1fr);gap:12px}.trio article+article{border-left:0}.studio{grid-template-columns:minmax(0,1fr)}}
