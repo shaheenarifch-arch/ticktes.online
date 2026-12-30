@@ -49,153 +49,8 @@
 
 
 
-  <style>
-    :root {
-      --ink: #061827;
-      --navy: #08263b;
-      --blue: #087ea4;
-      --cyan: #08a9d1;
-      --sky: #e9f8fc;
-      --orange: #ff7a3d;
-      --cream: #fffaf2;
-      --white: #ffffff;
-      --muted: #5f7380;
-      --line: rgba(8, 126, 164, .18);
-      --shadow: 0 22px 60px rgba(6, 38, 51, .12);
-    }
-
-    html { scroll-behavior: smooth; }
-    body { margin: 0; color: var(--ink); background: var(--white); }
-    .skip { position: absolute; left: -9999px; top: 8px; z-index: 999; }
-    .skip:focus { left: 12px; padding: 10px 16px; background: var(--ink); color: white; }
-
-    .hero {
-      background:
-        radial-gradient(circle at 85% 20%, rgba(8, 169, 209, .28), transparent 30%),
-        radial-gradient(circle at 10% 85%, rgba(255, 122, 61, .16), transparent 32%),
-        linear-gradient(135deg, #061827 0%, #0b3851 60%, #087ea4 100%);
-      color: white;
-      overflow: hidden;
-    }
-
-    .hero h1 { max-width: 820px; }
-    .hero h1 span { color: #7ee7ff; }
-    .lead { max-width: 760px; }
-
-    .hero-actions, .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 22px;
-    }
-
-    .button.secondary {
-      background: transparent;
-      color: white;
-      border: 1px solid rgba(255, 255, 255, .5);
-    }
-
-    .trust {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 22px;
-    }
-
-    .trust span {
-      padding: 8px 12px;
-      border: 1px solid rgba(255, 255, 255, .2);
-      border-radius: 999px;
-      background: rgba(255, 255, 255, .08);
-    }
-
-    .hero-art {
-      position: relative;
-      min-height: 440px;
-      border-radius: 34px;
-      background:
-        linear-gradient(160deg, rgba(255,255,255,.16), rgba(255,255,255,.04)),
-        radial-gradient(circle at 65% 30%, #4fd9f7, transparent 26%),
-        #08263b;
-      box-shadow: 0 36px 100px rgba(0,0,0,.3);
-    }
-
-    .ticket {
-      position: absolute;
-      left: 8%;
-      top: 12%;
-      width: min(300px, 74%);
-      padding: 26px;
-      border: 1px solid rgba(255,255,255,.24);
-      border-radius: 24px;
-      background: rgba(255,255,255,.13);
-      backdrop-filter: blur(16px);
-      box-shadow: 0 24px 70px rgba(0,0,0,.22);
-    }
-
-    .ticket.two { left: auto; right: 6%; top: auto; bottom: 11%; background: rgba(255,122,61,.18); }
-    .ticket h3 { margin: 8px 0; font-size: 1.45rem; }
-
-    .city-grid, .ticket-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .city-card, .ticket-card {
-      padding: 28px;
-      border: 1px solid var(--line);
-      border-radius: 26px;
-      background: linear-gradient(180deg, #fff, #f7fcfe);
-      box-shadow: var(--shadow);
-      transition: transform .22s ease, box-shadow .22s ease;
-    }
-
-    .city-card:hover, .ticket-card:hover { transform: translateY(-6px); box-shadow: 0 30px 70px rgba(6,38,51,.17); }
-    .city-kicker { color: var(--blue); font-weight: 800; text-transform: uppercase; font-size: .76rem; letter-spacing: .08em; }
-
-    .card-link-wrap { display: block; color: inherit; text-decoration: none; border-radius: 24px; height: 100%; }
-    .card-link-wrap .card { height: 100%; transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
-    .card-link-wrap:hover .card, .card-link-wrap:focus-visible .card { transform: translateY(-6px); box-shadow: var(--shadow); border-color: rgba(8,169,209,.38); }
-    .card-link-wrap:focus-visible, .partner-clickable:focus-visible, .promo a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; }
-
-    .massachusetts {
-      background: linear-gradient(135deg, #fff8ef, #eefaff);
-    }
-
-    .partner {
-      background: linear-gradient(135deg, #08263b, #087ea4);
-      color: white;
-      border-radius: 34px;
-      overflow: hidden;
-    }
-
-    .partner-copy a { color: inherit; }
-    .partner .button { background: white; color: var(--ink); }
-    .partner .button.secondary { background: transparent; color: white; }
-
-
-    .promo a { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
-    .promo img { width: auto; max-width: 100%; height: auto; object-fit: contain; }
-    .socials a { transition: transform .2s ease, background .2s ease; }
-    .socials a:hover, .socials a:focus-visible { transform: translateY(-3px); background: var(--cyan); color: white; }
-
-    @media (max-width: 900px) {
-      .city-grid, .ticket-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .hero-art { min-height: 360px; }
-    }
-
-    @media (max-width: 650px) {
-      .city-grid, .ticket-grid { grid-template-columns: 1fr; }
-      .hero-actions, .actions { flex-direction: column; align-items: stretch; }
-      .hero-actions .button, .actions .button { text-align: center; }
-      .card-link-wrap { width: 100%; }
-      .partner { border-radius: 25px; }
-      .promo { min-height: 150px; }
-      .about-list { padding-left: 18px; }
-      .hero-art { min-height: 420px; }
-    }
-  </style>
+  <link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/home.css">
 <meta property="og:image" content="https://ticktes.online/og-image.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is ticktes.online?", "acceptedAnswer": {"@type": "Answer", "text": "ticktes.online is an independent USA ticket and attraction-pass discovery website. It publishes planning guidance and links visitors to featured partners for current offers and checkout."}}, {"@type": "Question", "name": "Does ticktes.online sell tickets directly?", "acceptedAnswer": {"@type": "Answer", "text": "At launch, ticktes.online redirects visitors to partner websites. The partner controls inventory, pricing, payment, fulfillment, cancellation and refund terms."}}, {"@type": "Question", "name": "Where are GetOut offers available?", "acceptedAnswer": {"@type": "Answer", "text": "GetOut is currently presented as a featured Massachusetts partner. Visitors should verify current locations and availability on the partner website."}}, {"@type": "Question", "name": "Why are some links marked sponsored?", "acceptedAnswer": {"@type": "Answer", "text": "Sponsored links are affiliate links. ticktes.online may earn a commission from an eligible purchase without increasing the price shown by the partner."}}, {"@type": "Question", "name": "What should visitors verify before purchasing?", "acceptedAnswer": {"@type": "Answer", "text": "Verify the date, entry window, inclusions, reservation requirements, accessibility, restrictions, fees, cancellation terms and ticket delivery on the partner website."}}]}</script>
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
@@ -237,53 +92,150 @@
   </header>
 
   <main id="content">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow">USA tickets, passes and attractions</span>
-          <h1>Find the best USA <span>tickets, attractions and city passes.</span></h1>
-          <p class="lead">Explore museum tickets, attraction passes, observation decks, family attractions, theme parks and city savings across America's top destinations. Featured Massachusetts offers are currently supplied through GetOut.</p>
-
-          <form class="search" data-search>
-            <input type="search" aria-label="Search USA tickets and passes" placeholder="Search attractions, museums, city passes...">
-            <select aria-label="Choose ticket category">
-              <option>All tickets and passes</option>
-              <option>Attraction tickets</option>
-              <option>Museum passes</option>
-              <option>City passes</option>
-              <option>Theme parks</option>
-              <option>Family attractions</option>
-            </select>
-            <button type="submit">Search USA</button>
-          </form>
-
-          <div class="hero-actions">
-            <a class="button" href="#discover">Explore tickets</a>
-            <a class="button secondary" href="#massachusetts">View Massachusetts deals</a>
-            <a class="button secondary" href="boston">Boston tickets &amp; passes guide</a>
-          </div>
-
-          <div class="trust" aria-label="Ticktes assurances">
-            <span>USA attraction discovery</span>
-            <span>Massachusetts partner offers</span>
-            <span>Partner-managed checkout</span>
+    <section class="tear" aria-labelledby="hero-h">
+      <div class="container">
+        <h1 id="hero-h">USA attraction tickets and city passes. Pick a city, tear the stub.</h1>
+        <div class="stage">
+          <div class="gap"><strong></strong><a class="act full" href="boston">Open the Boston guide</a><button class="act" type="button">Next ticket</button></div>
+          <div class="ticket">
+            <div class="half main"><div class="sheet"><img src="https://images.unsplash.com/photo-1606373664971-bf9b25eb508d?w=1600&amp;h=900&amp;fit=crop&amp;q=72&amp;auto=format" alt="" fetchpriority="high"><i class="foil"></i></div><div class="print"><span class="what">Museums, family attractions, historic sites and tours</span><span class="name">Boston</span></div></div>
+            <i class="perf"></i>
+            <div class="half stub" aria-hidden="true"><div class="sheet"><img src="https://images.unsplash.com/photo-1606373664971-bf9b25eb508d?w=1600&amp;h=900&amp;fit=crop&amp;q=72&amp;auto=format" alt="" draggable="false"><i class="foil"></i></div><div class="print"><span class="pull">Pull to tear</span><b>Boston</b><i class="bars"></i></div></div>
           </div>
         </div>
+        <div class="under">
+          <div class="do"><button class="act full" type="button">Tear it off</button><p class="help">Drag the stub to the right, or use the button. It opens our city guide; it is not a ticket for entry. <a href="faq" style="text-decoration:underline">How this site works</a></p></div>
+          <ul class="book" aria-label="Your ticket stubs, one for each city">
+            <li><button class="slot" type="button" data-city="boston" data-pic="https://images.unsplash.com/photo-1606373664971-bf9b25eb508d?w=1600&amp;h=900&amp;fit=crop&amp;q=72&amp;auto=format">Boston</button></li>
+            <li><button class="slot" type="button" data-city="new-york" data-pic="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?w=1600&amp;h=900&amp;fit=crop&amp;q=72&amp;auto=format">New York</button></li>
+            <li><button class="slot" type="button" data-city="orlando" data-pic="https://images.unsplash.com/photo-1742326707268-6556f49e9456?w=1600&amp;h=900&amp;fit=crop&amp;q=72&amp;auto=format">Orlando</button></li>
+            <li><button class="slot" type="button" data-city="chicago" data-pic="https://images.unsplash.com/photo-1660525185695-05d8a6435258?w=1600&amp;h=900&amp;fit=crop&amp;q=72&amp;auto=format">Chicago</button></li>
+            <li><button class="slot" type="button" data-city="las-vegas" data-pic="https://images.unsplash.com/photo-1668261929011-4ade8c225292?w=1600&amp;h=900&amp;fit=crop&amp;q=72&amp;auto=format">Las Vegas</button></li>
+            <li><button class="slot" type="button" data-city="los-angeles" data-pic="https://images.unsplash.com/photo-1523595857-fe9ee689f76f?w=1600&amp;h=900&amp;fit=crop&amp;q=72&amp;auto=format">Los Angeles</button></li>
+          </ul>
+        </div>
+        <p id="said" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+      </div>
+    </section>
+    <section class="find" aria-label="Search">
+      <div class="container">
+        <form class="search" id="find">
+          <input id="q" type="search" aria-label="Search USA tickets and passes" placeholder="Try Chicago, museum or family">
+          <select id="cat" aria-label="Choose ticket category">
+            <option value="">All tickets and passes</option>
+            <option value="attraction-tickets">Attraction tickets</option>
+            <option value="museum-passes">Museum passes</option>
+            <option value="city-passes">City passes</option>
+            <option value="attraction-tickets">Theme parks</option>
+            <option value="family-activities">Family attractions</option>
+          </select>
+          <button type="submit">Search USA</button>
+        </form>
+        <!-- gulf-links --><div class="gulf-links">Visiting the UAE? <a href="/uae">Dubai &amp; Abu Dhabi tickets</a></div><!-- /gulf-links -->
+      </div>
+    </section>
 
-        <div class="hero-art" aria-label="USA tickets and passes illustration">
-          <div class="ticket">
-            <small>USA TICKET DISCOVERY</small>
-            <h2>Find passes that fit the plan.</h2>
-            <p>Start with the city, ticket type or attraction category, then review what to verify before booking.</p>
+    <section class="section" id="cities">
+      <div class="container">
+        <div class="heading"><h2>Six cities, six guides</h2><p>Ticktes.online is building destination-led ticket and pass guides for major USA cities. Massachusetts is the first partner-supported region.</p></div>
+        <ul class="rows">
+          <li><a href="boston" style="--c:#1b34d8;--t:#fff"><b>Boston</b><span>Museums, family attractions, historic sites, tours and featured GetOut promotions.</span><em>Boston tickets &amp; passes</em></a></li>
+          <li><a href="new-york" style="--c:#ff7a2e;--t:#160f38"><b>New York</b><span>Observation decks, major museums, attraction tickets and city-pass planning guidance.</span><em>New York tickets &amp; passes</em></a></li>
+          <li><a href="orlando" style="--c:#a9c8f2;--t:#160f38"><b>Orlando</b><span>Theme-park planning, family attractions and practical ticket-selection considerations.</span><em>Orlando tickets &amp; passes</em></a></li>
+          <li><a href="chicago" style="--c:#00796f;--t:#fff"><b>Chicago</b><span>Museums, observation decks, aquariums and multi-attraction pass considerations.</span><em>Chicago tickets &amp; passes</em></a></li>
+          <li><a href="las-vegas" style="--c:#b3128c;--t:#fff"><b>Las Vegas</b><span>Shows, viewing attractions, tours and ticket rules to review before purchase.</span><em>Las Vegas tickets &amp; passes</em></a></li>
+          <li><a href="los-angeles" style="--c:#ffa6c4;--t:#160f38"><b>Los Angeles</b><span>Studio attractions, museums, sightseeing and family ticket-planning ideas.</span><em>Los Angeles tickets &amp; passes</em></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section alt" id="discover">
+      <div class="container">
+        <div class="heading"><h2>Start with what you want to visit</h2><p>Each guide explains selection criteria, booking checks and partner responsibilities before you leave ticktes.online.</p></div>
+        <div class="strip">
+          <a href="attraction-tickets"><img src="https://images.unsplash.com/photo-1514321648849-f4e1d5da98dc?w=520&amp;h=650&amp;fit=crop&amp;q=72&amp;auto=format" alt="Ferris wheel against a clear sky" width="520" height="650" loading="lazy" decoding="async"><h3>Attraction tickets</h3><p>Review timed entry, ticket delivery, included access, date rules and essential booking checks.</p></a>
+          <a href="museum-passes"><img src="https://images.unsplash.com/photo-1544213456-bc37cb97df74?w=520&amp;h=650&amp;fit=crop&amp;q=72&amp;auto=format" alt="Visitors in a sculpture gallery" width="520" height="650" loading="lazy" decoding="async"><h3>Museum passes</h3><p>Plan cultural visits around reservations, special exhibitions, accessibility and included venues.</p></a>
+          <a href="city-passes"><img src="https://images.unsplash.com/photo-1673325334919-dfc969dcc53b?w=520&amp;h=650&amp;fit=crop&amp;q=72&amp;auto=format" alt="Kayaks on the Chicago River at sunset" width="520" height="650" loading="lazy" decoding="async"><h3>City passes</h3><p>Understand attraction bundles, validity periods, reservation rules and possible transport inclusions.</p></a>
+          <a href="attraction-tickets"><img src="https://images.unsplash.com/photo-1759179125042-98534a3d47bf?w=520&amp;h=650&amp;fit=crop&amp;q=72&amp;auto=format" alt="Riders on a roller coaster" width="520" height="650" loading="lazy" decoding="async"><h3>Theme-park tickets</h3><p>Check park dates, admission types, reservations, add-ons, age rules and refund restrictions.</p></a>
+          <a href="attraction-tickets"><img src="https://images.unsplash.com/photo-1756037020444-5e33a019e103?w=520&amp;h=650&amp;fit=crop&amp;q=72&amp;auto=format" alt="Two visitors looking over a city from a high window" width="520" height="650" loading="lazy" decoding="async"><h3>Observation decks</h3><p>Compare entry windows, weather considerations, sunset demand and flexible-ticket options.</p></a>
+          <a href="family-activities"><img src="https://images.unsplash.com/photo-1489015712802-f490a7a1061d?w=520&amp;h=650&amp;fit=crop&amp;q=72&amp;auto=format" alt="Child watching fish at an aquarium" width="520" height="650" loading="lazy" decoding="async"><h3>Family attraction passes</h3><p>Choose age-appropriate activities with duration, supervision, accessibility and comfort in mind.</p></a>
+        </div>
+        <p class="none" hidden>Nothing matched that search. Try a city name, or clear the box and search again to see everything.</p>
+      </div>
+    </section>
+
+    <section class="section" id="guides">
+      <div class="container">
+        <div class="heading">
+          <div>
+            <h2>Plan before you buy tickets.</h2>
           </div>
-          <div class="ticket two">
-            <small>MASSACHUSETTS SPOTLIGHT</small>
-            <h2>Featured GetOut offers</h2>
-            <p>GetOut is currently featured as a Massachusetts-focused partner.</p>
-          </div>
+          <p>Practical guides on city passes, skip-the-line entry and booking experiences. <a href="blog/">See all guides</a></p>
+        </div>
+        <div class="city-grid">
+          <article class="city-card">
+            <span class="city-kicker">Guide · 2026-10-22</span>
+            <h3>Things to Do in Boston: Tickets &amp; Passes Guide</h3>
+            <p>Plan your Boston trip: top attractions, free sights and smart ways to save on tickets and passes, with sample itineraries and booking tips for every visit.</p>
+            <a class="card-link" href="blog/things-to-do-boston-tickets-passes-guide">Read the guide →</a>
+          </article>
+          <article class="city-card">
+            <span class="city-kicker">Guide · 2026-10-21</span>
+            <h3>Affordable Passes for Outdoor Adventure Activities in National Parks</h3>
+            <p>Struggling to find affordable passes for outdoor adventure activities in national parks? Get causes, quick checks, and fixes to stop overpaying.</p>
+            <a class="card-link" href="blog/affordable-passes-for-outdoor-adventure-activities-in-nation">Read the guide →</a>
+          </article>
+          <article class="city-card">
+            <span class="city-kicker">Guide · 2026-10-19</span>
+            <h3>How to Book Guided Outdoor Recreation Experiences Near Me</h3>
+            <p>Learn how to book guided outdoor recreation experiences near me with this step-by-step guide covering research, booking platforms, safety checks, and tips.</p>
+            <a class="card-link" href="blog/how-to-book-guided-outdoor-recreation-experiences-near-me">Read the guide →</a>
+          </article>
         </div>
       </div>
-    </section><!-- gulf-links --><section class="gulf-links" aria-label="UAE and Saudi Arabia" style="background:#f5f4f1;padding:16px 18px;margin:0"><div style="max-width:1140px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:center"><strong style="color:#1b1b1d;font-size:1rem">Visiting the UAE?</strong><a href="/uae" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:999px;background:#1b1b1d;color:#fff;font-weight:700;text-decoration:none">Dubai &amp; Abu Dhabi tickets</a></div></section><!-- /gulf-links -->
+    </section>
+
+    <section class="section massachusetts" id="massachusetts">
+      <div class="container">
+        <div class="heading"><h2>Massachusetts first</h2><p>GetOut is currently the featured Massachusetts partner on ticktes.online. The platform's wider USA pages provide editorial discovery until additional partner inventory is approved.</p></div>
+        <div class="cols"><div><h3>Boston attractions</h3><p>Explore museum, historic-site, family-attraction and sightseeing ideas before checking current partner availability.</p></div><div><h3>Family days out</h3><p>Review age guidance, expected duration, accessibility, transport and weather considerations.</p></div><div><h3>Massachusetts deals</h3><p>Continue to the approved GetOut promotions below to verify current destinations, dates and terms.</p></div></div>
+        <div class="getout">
+          <h2><a href="getout">Discover Massachusetts offers with GetOut</a></h2>
+          <div><p>GetOut currently powers featured Massachusetts experiences on ticktes.online while the platform expands editorial coverage of USA attractions, tickets and passes. The partner controls live locations, availability, prices, payment, fulfillment, changes and refunds.</p>
+          <div class="actions">
+              <a class="button" href="https://www.awin1.com/awclick.php?gid=603241&amp;mid=124814&amp;awinaffid=3067297&amp;linkid=4770541&amp;clickref=" rel="sponsored noopener noreferrer" target="_blank">Start your GetOut adventure</a>
+              <a class="button secondary" href="https://www.awin1.com/awclick.php?gid=603241&amp;mid=124814&amp;awinaffid=3067297&amp;linkid=4781673&amp;clickref=" rel="sponsored noopener noreferrer" target="_blank">View GetOut offers</a>
+            </div></div>
+        </div>
+        <div class="promo-grid">
+          <div class="promo">
+            <a href="https://www.awin1.com/cread.php?s=4884413&amp;v=124814&amp;q=614294&amp;r=3067297" rel="sponsored noopener noreferrer" target="_blank">
+              <img src="https://www.awin1.com/cshow.php?s=4884413&amp;v=124814&amp;q=614294&amp;r=3067297" alt="GetOut Massachusetts featured experience promotion" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="promo">
+            <a href="https://www.awin1.com/cread.php?s=4711548&amp;v=124814&amp;q=598983&amp;r=3067297" rel="sponsored noopener noreferrer" target="_blank">
+              <img src="https://www.awin1.com/cshow.php?s=4711548&amp;v=124814&amp;q=598983&amp;r=3067297" alt="GetOut Massachusetts destination promotion" loading="lazy" decoding="async">
+            </a>
+          </div>
+          <div class="promo">
+            <a href="https://www.awin1.com/cread.php?s=4711594&amp;v=124814&amp;q=598983&amp;r=3067297" rel="sponsored noopener noreferrer" target="_blank">
+              <img src="https://www.awin1.com/cshow.php?s=4711594&amp;v=124814&amp;q=598983&amp;r=3067297" alt="GetOut Massachusetts getaway promotion" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+
+        <div class="disclosure"><strong>Sponsored content:</strong> ticktes.online may receive compensation from eligible purchases completed after visitors follow these links.</div>
+      </div>
+    </section>
+
+    <section class="section tiqets" id="tiqets" aria-label="Tiqets museum and attraction tickets">
+      <div class="container">
+        <h2>Book museum and attraction tickets with Tiqets</h2>
+        <div><p>Tiqets sells instant, mobile tickets to museums and attractions in the USA and worldwide. Skip-the-line entry is available at some venues, and many tickets offer flexible cancellation. Check each ticket's terms before you book.</p><p><strong>How booking works:</strong> choose your attraction, date and time on Tiqets and pay on their site. Your ticket is delivered to your phone to show at the entrance.</p><div class="actions"><a class="button" href="https://tiqets.tpo.mx/nbGdhefs" rel="sponsored nofollow noopener" target="_blank">Find tickets on Tiqets</a></div><p class="tiqets-note"><strong>Sponsored:</strong> ticktes.online may earn a commission at no extra cost to you. <a href="affiliate-disclosure">Read our affiliate disclosure</a>.</p></div>
+      </div>
+    </section>
+
 <!-- amz-shop:start -->
 <style id="amz-shop-css">
 /* Shop Amazon section (Dec 2026): Amazon orange, bold black one-line buttons, whole card clickable. */
@@ -320,302 +272,23 @@
 </style>
 <section class="amz-shop" id="amazon-picks" aria-labelledby="amz-h" data-amz-site="ticktes.online" data-amz-top="Portable power bank"><p class="amz-kicker"><b>Shop Amazon</b>Paid links</p><h2 id="amz-h">Day-out essentials</h2><p class="amz-sub">Handy gear for city passes, theme parks and attractions. Compare reviews and delivery times on Amazon before you buy.</p><a class="amz-best" href="https://www.amazon.com/Best-Sellers-Sports-Outdoors/zgbs/sporting-goods?tag=ticktesonline-20" target="_blank" rel="sponsored nofollow noopener" data-amz-slot="best" data-amz-item="best-sellers" aria-label="See today&#x27;s best sellers in sports &amp; outdoors (opens in a new tab)">See today&#x27;s best sellers in sports &amp; outdoors&nbsp;&rarr;</a><div class="amz-grid"><article class="amz-card"><img class="amz-img" src="https://images.unsplash.com/photo-1585995603413-eb35b5f4a50b?w=520&amp;h=390&amp;fit=crop&amp;q=70&amp;auto=format" alt="Slim power bank with cables" width="520" height="390" loading="lazy" decoding="async"><h3>Portable power bank</h3><p>Keep your phone charged for e-tickets and maps all day.</p><a class="amz-buy" href="https://www.amazon.com/s?k=portable+power+bank+phone&amp;tag=ticktesonline-20" target="_blank" rel="sponsored nofollow noopener" data-amz-slot="card" data-amz-item="portable-power-bank" aria-label="See prices &amp; reviews on Amazon: Portable power bank (opens in a new tab)">See prices &amp; reviews on Amazon</a></article><article class="amz-card"><img class="amz-img" src="https://images.unsplash.com/photo-1620786514669-06e2340fce71?w=520&amp;h=390&amp;fit=crop&amp;q=70&amp;auto=format" alt="Black crossbody bag" width="520" height="390" loading="lazy" decoding="async"><h3>Crossbody bag</h3><p>Hands-free and secure in busy crowds.</p><a class="amz-buy" href="https://www.amazon.com/s?k=crossbody+bag+anti+theft&amp;tag=ticktesonline-20" target="_blank" rel="sponsored nofollow noopener" data-amz-slot="card" data-amz-item="crossbody-bag" aria-label="See prices &amp; reviews on Amazon: Crossbody bag (opens in a new tab)">See prices &amp; reviews on Amazon</a></article><article class="amz-card"><img class="amz-img" src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=520&amp;h=390&amp;fit=crop&amp;q=70&amp;auto=format" alt="Green insulated water bottle" width="520" height="390" loading="lazy" decoding="async"><h3>Insulated water bottle</h3><p>Stay hydrated through long queues and park days.</p><a class="amz-buy" href="https://www.amazon.com/s?k=insulated+water+bottle&amp;tag=ticktesonline-20" target="_blank" rel="sponsored nofollow noopener" data-amz-slot="card" data-amz-item="insulated-water-bottle" aria-label="See prices &amp; reviews on Amazon: Insulated water bottle (opens in a new tab)">See prices &amp; reviews on Amazon</a></article><article class="amz-card"><img class="amz-img" src="https://images.unsplash.com/photo-1666696977487-7c5e36e4ade9?w=520&amp;h=390&amp;fit=crop&amp;q=70&amp;auto=format" alt="Pink umbrella on a rainy street" width="520" height="390" loading="lazy" decoding="async"><h3>Compact travel umbrella</h3><p>Fits a day bag for sudden city showers.</p><a class="amz-buy" href="https://www.amazon.com/s?k=compact+travel+umbrella&amp;tag=ticktesonline-20" target="_blank" rel="sponsored nofollow noopener" data-amz-slot="card" data-amz-item="compact-travel-umbrella" aria-label="See prices &amp; reviews on Amazon: Compact travel umbrella (opens in a new tab)">See prices &amp; reviews on Amazon</a></article><article class="amz-card"><img class="amz-img" src="https://images.unsplash.com/photo-1559780528-19fc03b3a725?w=520&amp;h=390&amp;fit=crop&amp;q=70&amp;auto=format" alt="Person looking through binoculars" width="520" height="390" loading="lazy" decoding="async"><h3>Compact binoculars</h3><p>Better views at stadiums, shows and lookouts.</p><a class="amz-buy" href="https://www.amazon.com/s?k=compact+binoculars&amp;tag=ticktesonline-20" target="_blank" rel="sponsored nofollow noopener" data-amz-slot="card" data-amz-item="compact-binoculars" aria-label="See prices &amp; reviews on Amazon: Compact binoculars (opens in a new tab)">See prices &amp; reviews on Amazon</a></article><article class="amz-card"><img class="amz-img" src="https://images.unsplash.com/photo-1655972670403-243839675e06?w=520&amp;h=390&amp;fit=crop&amp;q=70&amp;auto=format" alt="Man in a green rain jacket" width="520" height="390" loading="lazy" decoding="async"><h3>Packable rain jacket</h3><p>Light, waterproof layer for outdoor attractions.</p><a class="amz-buy" href="https://www.amazon.com/s?k=packable+rain+jacket&amp;tag=ticktesonline-20" target="_blank" rel="sponsored nofollow noopener" data-amz-slot="card" data-amz-item="packable-rain-jacket" aria-label="See prices &amp; reviews on Amazon: Packable rain jacket (opens in a new tab)">See prices &amp; reviews on Amazon</a></article><article class="amz-card"><img class="amz-img" src="https://images.unsplash.com/photo-1500154040473-d91a2e21a6ea?w=520&amp;h=390&amp;fit=crop&amp;q=70&amp;auto=format" alt="Tourist taking a photo on a city bridge" width="520" height="390" loading="lazy" decoding="async"><h3>Phone lanyard &amp; grip</h3><p>Keep your phone handy for tickets and photos.</p><a class="amz-buy" href="https://www.amazon.com/s?k=phone+lanyard+crossbody&amp;tag=ticktesonline-20" target="_blank" rel="sponsored nofollow noopener" data-amz-slot="card" data-amz-item="phone-lanyard-grip" aria-label="See prices &amp; reviews on Amazon: Phone lanyard &amp; grip (opens in a new tab)">See prices &amp; reviews on Amazon</a></article><article class="amz-card"><img class="amz-img" src="https://images.unsplash.com/photo-1624028409599-ba168bfd6586?w=520&amp;h=390&amp;fit=crop&amp;q=70&amp;auto=format" alt="Walking sneakers on a sidewalk" width="520" height="390" loading="lazy" decoding="async"><h3>Comfortable walking shoes</h3><p>Cushioned shoes for full days on your feet.</p><a class="amz-buy" href="https://www.amazon.com/s?k=comfortable+walking+shoes&amp;tag=ticktesonline-20" target="_blank" rel="sponsored nofollow noopener" data-amz-slot="card" data-amz-item="comfortable-walking-shoes" aria-label="See prices &amp; reviews on Amazon: Comfortable walking shoes (opens in a new tab)">See prices &amp; reviews on Amazon</a></article></div><p class="amz-note">As an Amazon Associate I earn from qualifying purchases. Prices and availability may change. Photos are illustrative, via <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a>. See our <a href="affiliate-disclosure">affiliate disclosure</a>.</p></section>
 <!-- amz-shop:end -->
-
-
-    <section class="section" id="cities">
-      <div class="container">
-        <div class="heading">
-          <div>
-            <span class="eyebrow">Popular USA destinations</span>
-            <h2>Explore attraction ideas by city.</h2>
-          </div>
-          <p>Ticktes.online is building destination-led ticket and pass guides for major USA cities. Massachusetts is the first partner-supported region.</p>
-        </div>
-
-        <div class="city-grid">
-          <article class="city-card">
-            <span class="city-kicker">Massachusetts spotlight</span>
-            <h3>Boston</h3>
-            <p>Museums, family attractions, historic sites, tours and featured GetOut promotions.</p>
-            <a class="card-link" href="boston">Boston tickets &amp; passes →</a>
-          </article>
-
-          <article class="city-card">
-            <span class="city-kicker">USA discovery guide</span>
-            <h3>New York</h3>
-            <p>Observation decks, major museums, attraction tickets and city-pass planning guidance.</p>
-            <a class="card-link" href="new-york">New York tickets &amp; passes →</a>
-          </article>
-
-          <article class="city-card">
-            <span class="city-kicker">USA discovery guide</span>
-            <h3>Orlando</h3>
-            <p>Theme-park planning, family attractions and practical ticket-selection considerations.</p>
-            <a class="card-link" href="orlando">Orlando tickets &amp; passes →</a>
-          </article>
-
-          <article class="city-card">
-            <span class="city-kicker">USA discovery guide</span>
-            <h3>Chicago</h3>
-            <p>Museums, observation decks, aquariums and multi-attraction pass considerations.</p>
-            <a class="card-link" href="chicago">Chicago tickets &amp; passes →</a>
-          </article>
-
-          <article class="city-card">
-            <span class="city-kicker">USA discovery guide</span>
-            <h3>Las Vegas</h3>
-            <p>Shows, viewing attractions, tours and ticket rules to review before purchase.</p>
-            <a class="card-link" href="las-vegas">Las Vegas tickets &amp; passes →</a>
-          </article>
-
-          <article class="city-card">
-            <span class="city-kicker">USA discovery guide</span>
-            <h3>Los Angeles</h3>
-            <p>Studio attractions, museums, sightseeing and family ticket-planning ideas.</p>
-            <a class="card-link" href="los-angeles">Los Angeles tickets &amp; passes →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="guides">
-      <div class="container">
-        <div class="heading">
-          <div>
-            <span class="eyebrow">Latest travel guides</span>
-            <h2>Plan before you buy tickets.</h2>
-          </div>
-          <p>Practical guides on city passes, skip-the-line entry and booking experiences. <a href="blog/">See all guides →</a></p>
-        </div>
-        <div class="city-grid">
-          <article class="city-card">
-            <span class="city-kicker">Guide · 2026-10-22</span>
-            <h3>Things to Do in Boston: Tickets &amp; Passes Guide</h3>
-            <p>Plan your Boston trip: top attractions, free sights and smart ways to save on tickets and passes, with sample itineraries and booking tips for every visit.</p>
-            <a class="card-link" href="blog/things-to-do-boston-tickets-passes-guide">Read the guide →</a>
-          </article>
-          <article class="city-card">
-            <span class="city-kicker">Guide · 2026-10-21</span>
-            <h3>Affordable Passes for Outdoor Adventure Activities in National Parks</h3>
-            <p>Struggling to find affordable passes for outdoor adventure activities in national parks? Get causes, quick checks, and fixes to stop overpaying.</p>
-            <a class="card-link" href="blog/affordable-passes-for-outdoor-adventure-activities-in-nation">Read the guide →</a>
-          </article>
-          <article class="city-card">
-            <span class="city-kicker">Guide · 2026-10-19</span>
-            <h3>How to Book Guided Outdoor Recreation Experiences Near Me</h3>
-            <p>Learn how to book guided outdoor recreation experiences near me with this step-by-step guide covering research, booking platforms, safety checks, and tips.</p>
-            <a class="card-link" href="blog/how-to-book-guided-outdoor-recreation-experiences-near-me">Read the guide →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt" id="discover">
-      <div class="container">
-        <div class="heading">
-          <div>
-            <span class="eyebrow">Browse tickets and passes</span>
-            <h2>Start with what you want to visit.</h2>
-          </div>
-          <p>Each guide explains selection criteria, booking checks and partner responsibilities before visitors leave ticktes.online.</p>
-        </div>
-
-        <div class="grid grid-3">
-          <a class="card-link-wrap" href="attraction-tickets" aria-label="Explore attraction tickets">
-            <article class="card" data-filter>
-              <div class="icon">🎟️</div>
-              <h3>Attraction tickets</h3>
-              <p>Review timed entry, ticket delivery, included access, date rules and essential booking checks.</p>
-              <span class="card-link" aria-hidden="true">Explore →</span>
-            </article>
-          </a>
-
-          <a class="card-link-wrap" href="museum-passes" aria-label="Explore museum passes">
-            <article class="card" data-filter>
-              <div class="icon">🏛️</div>
-              <h3>Museum passes</h3>
-              <p>Plan cultural visits around reservations, special exhibitions, accessibility and included venues.</p>
-              <span class="card-link" aria-hidden="true">Explore →</span>
-            </article>
-          </a>
-
-          <a class="card-link-wrap" href="city-passes" aria-label="Explore city passes">
-            <article class="card" data-filter>
-              <div class="icon">🌆</div>
-              <h3>City passes</h3>
-              <p>Understand attraction bundles, validity periods, reservation rules and possible transport inclusions.</p>
-              <span class="card-link" aria-hidden="true">Explore →</span>
-            </article>
-          </a>
-
-          <a class="card-link-wrap" href="attraction-tickets" aria-label="Explore theme park tickets">
-            <article class="card" data-filter>
-              <div class="icon">🎢</div>
-              <h3>Theme-park tickets</h3>
-              <p>Check park dates, admission types, reservations, add-ons, age rules and refund restrictions.</p>
-              <span class="card-link" aria-hidden="true">Explore →</span>
-            </article>
-          </a>
-
-          <a class="card-link-wrap" href="attraction-tickets" aria-label="Explore observation deck tickets">
-            <article class="card" data-filter>
-              <div class="icon">🏙️</div>
-              <h3>Observation decks</h3>
-              <p>Compare entry windows, weather considerations, sunset demand and flexible-ticket options.</p>
-              <span class="card-link" aria-hidden="true">Explore →</span>
-            </article>
-          </a>
-
-          <a class="card-link-wrap" href="family-activities" aria-label="Explore family attraction passes">
-            <article class="card" data-filter>
-              <div class="icon">👨‍👩‍👧‍👦</div>
-              <h3>Family attraction passes</h3>
-              <p>Choose age-appropriate activities with duration, supervision, accessibility and comfort in mind.</p>
-              <span class="card-link" aria-hidden="true">Explore →</span>
-            </article>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section massachusetts" id="massachusetts">
-      <div class="container">
-        <div class="heading">
-          <div>
-            <span class="eyebrow">Massachusetts spotlight</span>
-            <h2>Local experience discovery starts here.</h2>
-          </div>
-          <p>GetOut is currently the featured Massachusetts partner on ticktes.online. The platform's wider USA pages provide editorial discovery until additional partner inventory is approved.</p>
-        </div>
-
-        <div class="ticket-grid">
-          <article class="ticket-card">
-            <h3>Boston attractions</h3>
-            <p>Explore museum, historic-site, family-attraction and sightseeing ideas before checking current partner availability.</p>
-          </article>
-          <article class="ticket-card">
-            <h3>Family days out</h3>
-            <p>Review age guidance, expected duration, accessibility, transport and weather considerations.</p>
-          </article>
-          <article class="ticket-card">
-            <h3>Massachusetts deals</h3>
-            <p>Continue to the approved GetOut promotions below to verify current destinations, dates and terms.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="section">
       <div class="container">
-        <div class="partner">
-          <a class="partner-art" href="getout" aria-label="Open the GetOut Massachusetts partner page"></a>
-          <div class="partner-copy">
-            <span class="eyebrow">Featured Massachusetts partner</span>
-            <h2><a href="getout">Discover Massachusetts offers with GetOut.</a></h2>
-            <p>GetOut currently powers featured Massachusetts experiences on ticktes.online while the platform expands editorial coverage of USA attractions, tickets and passes. The partner controls live locations, availability, prices, payment, fulfillment, changes and refunds.</p>
-            <div class="actions">
-              <a class="button" href="https://www.awin1.com/awclick.php?gid=603241&amp;mid=124814&amp;awinaffid=3067297&amp;linkid=4770541&amp;clickref=" rel="sponsored noopener noreferrer" target="_blank">Start your GetOut adventure ↗</a>
-              <a class="button secondary" href="https://www.awin1.com/awclick.php?gid=603241&amp;mid=124814&amp;awinaffid=3067297&amp;linkid=4781673&amp;clickref=" rel="sponsored noopener noreferrer" target="_blank">View GetOut offers ↗</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt">
-      <div class="container">
-        <div class="heading">
-          <div>
-            <span class="eyebrow">Partner promotions</span>
-            <h2>Current GetOut promotions</h2>
-          </div>
-          <p>These Awin-hosted creatives and sponsored links were supplied for the launch. Open the partner destination to verify location, availability, eligibility, price and conditions.</p>
-        </div>
-
-        <div class="promo-grid">
-          <div class="promo">
-            <a href="https://www.awin1.com/cread.php?s=4884413&amp;v=124814&amp;q=614294&amp;r=3067297" rel="sponsored noopener noreferrer" target="_blank">
-              <img src="https://www.awin1.com/cshow.php?s=4884413&amp;v=124814&amp;q=614294&amp;r=3067297" alt="GetOut Massachusetts featured experience promotion" loading="lazy" decoding="async">
-            </a>
-          </div>
-          <div class="promo">
-            <a href="https://www.awin1.com/cread.php?s=4711548&amp;v=124814&amp;q=598983&amp;r=3067297" rel="sponsored noopener noreferrer" target="_blank">
-              <img src="https://www.awin1.com/cshow.php?s=4711548&amp;v=124814&amp;q=598983&amp;r=3067297" alt="GetOut Massachusetts destination promotion" loading="lazy" decoding="async">
-            </a>
-          </div>
-          <div class="promo">
-            <a href="https://www.awin1.com/cread.php?s=4711594&amp;v=124814&amp;q=598983&amp;r=3067297" rel="sponsored noopener noreferrer" target="_blank">
-              <img src="https://www.awin1.com/cshow.php?s=4711594&amp;v=124814&amp;q=598983&amp;r=3067297" alt="GetOut Massachusetts getaway promotion" loading="lazy" decoding="async">
-            </a>
-          </div>
-        </div>
-
-        <div class="disclosure"><strong>Sponsored content:</strong> ticktes.online may receive compensation from eligible purchases completed after visitors follow these links.</div>
-      </div>
-    </section>
-
-    <section class="section" id="tiqets">
-      <div class="container">
-        <article class="card tiqets-card" aria-label="Tiqets museum and attraction tickets"><span class="eyebrow">Museum &amp; attraction tickets</span><h2>Book museum and attraction tickets with Tiqets.</h2><p>Tiqets sells instant, mobile tickets to museums and attractions in the USA and worldwide. Skip-the-line entry is available at some venues, and many tickets offer flexible cancellation. Check each ticket's terms before you book.</p><p class="tiqets-help"><strong>How booking works:</strong> choose your attraction, date and time on Tiqets and pay on their site. Your ticket is delivered to your phone to show at the entrance.</p><div class="actions"><a class="button" href="https://tiqets.tpo.mx/nbGdhefs" rel="sponsored nofollow noopener" target="_blank">Find tickets on Tiqets ↗</a></div><p class="tiqets-note"><strong>Sponsored:</strong> ticktes.online may earn a commission at no extra cost to you. <a href="affiliate-disclosure">Read our affiliate disclosure</a>.</p></article>
-      </div>
-    </section>
-
-
-    <section class="section">
-      <div class="container">
-        <div class="heading">
-          <div>
-            <span class="eyebrow">Why ticktes.online</span>
-            <h2>Ticket discovery without pretending to be the seller.</h2>
-          </div>
-          <p>Editorial guidance stays separate from partner-controlled inventory, pricing and checkout.</p>
-        </div>
-
-        <div class="grid grid-4">
-          <a class="card-link-wrap" href="things-to-do">
-            <article class="card"><div class="icon">🇺🇸</div><h3>USA focus</h3><p>Destination and ticket guides are organized around USA cities, attractions and passes.</p></article>
-          </a>
-          <a class="card-link-wrap" href="faq">
-            <article class="card"><div class="icon">🧭</div><h3>Practical selection</h3><p>Review inclusions, entry windows, accessibility, restrictions and cancellations before purchase.</p></article>
-          </a>
-          <a class="card-link-wrap" href="affiliate-disclosure">
-            <article class="card"><div class="icon">🔗</div><h3>Clear partner handoff</h3><p>Sponsored links are identified and the partner remains responsible for the transaction.</p></article>
-          </a>
-          <a class="card-link-wrap" href="getout">
-            <article class="card"><div class="icon">📍</div><h3>Massachusetts first</h3><p>GetOut is currently presented as a Massachusetts-focused featured partner.</p></article>
-          </a>
-        </div>
+        <div class="heading"><h2>We help you choose. Partners sell the ticket.</h2><p>Editorial guidance stays separate from partner-controlled inventory, pricing and checkout.</p></div>
+        <div class="cols four"><a href="things-to-do"><h3>USA focus</h3><p>Destination and ticket guides are organized around USA cities, attractions and passes.</p></a><a href="faq"><h3>Practical selection</h3><p>Review inclusions, entry windows, accessibility, restrictions and cancellations before purchase.</p></a><a href="affiliate-disclosure"><h3>Clear partner handoff</h3><p>Sponsored links are identified and the partner remains responsible for the transaction.</p></a><a href="getout"><h3>Massachusetts first</h3><p>GetOut is currently presented as a Massachusetts-focused featured partner.</p></a></div>
       </div>
     </section>
 
     <section class="section alt" id="about">
       <div class="container copy">
-        <span class="eyebrow">About Ticktes</span>
-        <h2>Helping visitors find better USA tickets, passes and attractions.</h2>
-        <p>ticktes.online is a USA-focused ticket and attraction-pass discovery website. It brings together practical guidance for attraction tickets, museum passes, city passes, family attractions, theme parks and sightseeing.</p>
-        <p>The website does not replace live information shown by a seller. Prices, availability, schedules, ticket delivery, accessibility arrangements, cancellations and refunds can change. Visitors should always verify final details on the linked partner website before purchasing.</p>
-        <h3>Current partner coverage</h3>
-        <p>GetOut is currently the featured Massachusetts partner. Wider USA destination content is editorial discovery unless a page clearly identifies an approved partner promotion.</p>
+        <div><h2>How does ticktes.online work?</h2></div>
+        <div><p>ticktes.online helps visitors discover USA ticket and pass categories, understand what to check before booking and follow clearly identified editorial or sponsored links to relevant partners. Unless a page explicitly states otherwise, ticket inventory, pricing, payments, confirmation, amendments and refunds are handled by the linked partner.</p><p>ticktes.online is a USA-focused ticket and attraction-pass discovery website. It brings together practical guidance for attraction tickets, museum passes, city passes, family attractions, theme parks and sightseeing.</p><p>The website does not replace live information shown by a seller. Prices, availability, schedules, ticket delivery, accessibility arrangements, cancellations and refunds can change. Visitors should always verify final details on the linked partner website before purchasing.</p><h3>Current partner coverage</h3><p>GetOut is currently the featured Massachusetts partner. Wider USA destination content is editorial discovery unless a page clearly identifies an approved partner promotion.</p></div>
       </div>
     </section>
 
     <section class="section">
-      <div class="container copy">
-        <span class="eyebrow">AEO quick answer</span>
-        <h2>How does ticktes.online work?</h2>
-        <p>ticktes.online helps visitors discover USA ticket and pass categories, understand what to check before booking and follow clearly identified editorial or sponsored links to relevant partners. Unless a page explicitly states otherwise, ticket inventory, pricing, payments, confirmation, amendments and refunds are handled by the linked partner.</p>
-      </div>
-    </section>
-
-    <section class="section alt">
-      <div class="container">
-        <div class="heading">
-          <div>
-            <span class="eyebrow">Frequently asked questions</span>
-            <h2>Answers before the partner handoff.</h2>
-          </div>
-        </div>
-
+      <div class="container ask">
+        <h2>Questions before you book</h2>
         <div class="faq">
           <details><summary>What is ticktes.online?</summary><p>ticktes.online is an independent USA ticket and attraction-pass discovery website. It publishes planning guidance and links visitors to featured partners for current offers and checkout.</p></details>
           <details><summary>Does ticktes.online sell tickets directly?</summary><p>At launch, ticktes.online redirects visitors to partner websites. The partner controls inventory, pricing, payment, fulfillment, cancellation and refund terms.</p></details>
@@ -711,6 +384,7 @@
 <nav class="sister-sites" aria-label="Our sister site" style="display:block;width:100%;max-width:1200px;box-sizing:border-box;margin:12px auto 0;padding:12px 16px;border-top:1px solid rgba(128,128,128,.25);font-size:13px;line-height:1.7;text-align:center"><p style="margin:0">Travelling to London or Europe? Compare city sightseeing passes at <a href="https://ezpass.uk/" style="display:inline;margin:0;font-size:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px">EasyPass</a> <span style="opacity:.7">(UK and European city passes)</span></p></nav></footer>
 
   <script src="app.js" defer></script>
+  <script src="assets/js/home.js" defer></script>
   <script>
     (function () {
       const params = new URLSearchParams(window.location.search);
