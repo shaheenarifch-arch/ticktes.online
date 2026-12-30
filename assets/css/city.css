@@ -1,0 +1,69 @@
+/* City guides: each page is the ticket the visitor just tore. Loaded after home.css. */
+.breadcrumbs{width:auto;max-width:none;margin:0;padding:2px max(20px,calc(50% - 640px)) 0;background:var(--hue);color:var(--on);font-size:15px}
+.breadcrumbs a{text-decoration:underline;text-underline-offset:4px}
+.hero{background:var(--hue);color:var(--on);padding:16px 0 clamp(44px,6vw,84px);overflow:clip}
+.hero :focus-visible{outline-color:currentColor}
+.torn-ticket{position:relative;height:clamp(300px,50svh,520px);filter:drop-shadow(0 22px 26px #0005)}
+.torn-ticket .half{width:78%;background:#0b0628}
+.torn-ticket .foil{--gx:70%;--gy:8%}
+.hero h1{position:absolute;z-index:3;left:clamp(18px,3vw,44px);bottom:clamp(14px,2.4vw,32px);max-width:none;margin:0;color:#fff;font-size:inherit;line-height:1;letter-spacing:0}
+.hero h1 span{color:#fff}
+.hero h1 .what{margin:14px 0 0;font:700 clamp(17px,2vw,27px)/1.15 Anybody,sans-serif;font-stretch:92%}
+.hero .gap{visibility:visible}
+.under-ticket{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px 60px;margin-top:34px;align-items:end}
+.lead,.mp-verdict{max-width:40em;margin:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font-size:clamp(18px,1.7vw,22px);line-height:1.5}
+.mp-meta,.hero .photo-credit{margin:0;color:inherit;font-size:15px}.mp-meta a,.photo-credit a{text-decoration:underline}
+.photo-credit{margin:10px 0 0;color:var(--soft);font-size:15px}
+
+.copy.container{display:block}
+.copy>p,.copy>.help{max-width:44em}
+.section h2{margin:0 0 18px;font-size:clamp(31px,4.4vw,58px);line-height:1;letter-spacing:-.015em;font-stretch:88%}
+.section .heading h2{margin:0}
+.split{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:6px 60px}
+.split p,.split li{color:var(--soft)}.split li strong{color:var(--ink)}
+.split div>p:first-child{margin-top:0}.split ul{margin:0 0 18px;padding:0;list-style:none}.split li{padding:16px 0;border-bottom:2px solid var(--ink)}.split li:first-child{border-top:2px solid var(--ink)}
+.split p a,.split li a,.help a,.mp-help a,.compare a:not(.button){color:var(--violet);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.help{margin:22px 0;padding:18px 20px;border:0;border-radius:0;background:var(--mist);color:var(--ink)}.section.alt .help{background:#fff}
+.passband{background:var(--hue);color:var(--on)}
+.passband .split p,.passband .split li,.passband .split li strong,.passband .split p a,.passband .split li a{color:inherit}.passband .split li{border-color:currentColor}
+.passband .help{background:#fff;color:var(--ink)}.passband .help a{color:var(--violet)!important}.passband :focus-visible{outline-color:currentColor}
+
+/* attractions: coupons to punch */
+.count{position:sticky;top:68px;z-index:5;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between;margin:26px 0 18px;padding:14px 20px;background:var(--ink);color:#fff;font-weight:600}
+.count b{font:800 22px/1.2 Anybody,sans-serif;font-stretch:80%}.count a{text-decoration:underline;text-underline-offset:4px}.count a:focus-visible{outline-color:#fff}
+.copy .attr-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 0;margin:0;padding:0;list-style:none}
+.attr-list li,.mp-picks .mp-card{--r:11px;border:0;border-radius:0;box-shadow:none;background:var(--mist);
+-webkit-mask:radial-gradient(circle var(--r) at 0 0,#0000 97%,#000 100%) left top/51% 51% no-repeat,radial-gradient(circle var(--r) at 100% 0,#0000 97%,#000 100%) right top/51% 51% no-repeat,radial-gradient(circle var(--r) at 0 100%,#0000 97%,#000 100%) left bottom/51% 51% no-repeat,radial-gradient(circle var(--r) at 100% 100%,#0000 97%,#000 100%) right bottom/51% 51% no-repeat;
+mask:radial-gradient(circle var(--r) at 0 0,#0000 97%,#000 100%) left top/51% 51% no-repeat,radial-gradient(circle var(--r) at 100% 0,#0000 97%,#000 100%) right top/51% 51% no-repeat,radial-gradient(circle var(--r) at 0 100%,#0000 97%,#000 100%) left bottom/51% 51% no-repeat,radial-gradient(circle var(--r) at 100% 100%,#0000 97%,#000 100%) right bottom/51% 51% no-repeat}
+.attr-list li{position:relative;display:flex;flex-direction:column;padding:26px 22px 22px;border-left:3px dotted #fff;color:var(--soft);font-size:16px;line-height:1.45;transition:background .2s,color .2s}
+.attr-list li strong{margin:0 34px 8px 0;color:inherit;font:800 23px/1.05 Anybody,sans-serif;font-stretch:76%}.attr-list li:not(.on) strong{color:var(--ink)}
+.attr-list li:after{content:"";position:absolute;top:22px;right:20px;width:26px;height:26px;border:2px dashed currentColor;border-radius:50%}
+.attr-list li.on{background:var(--hue);color:var(--on)}
+.attr-list li.on:after{border:0;background:#fff;box-shadow:inset 0 3px 4px #0006;animation:punch .28s cubic-bezier(.3,1.8,.5,1)}
+@keyframes punch{from{transform:scale(2.2);opacity:0}}
+.punch{align-self:start;margin-top:auto;min-height:46px;padding:8px 16px;border:2px solid currentColor;border-radius:0;background:none;color:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.attr-list li .punch:before{content:"";position:absolute;inset:0}
+.attr-list li:not(.on) .punch{color:var(--ink)}.free{display:block;margin-top:8px;font-weight:700}.attr-list li>.free+.punch,.attr-list li>.gapfill+.punch{margin-top:16px}
+.gapfill{flex:1}
+.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:44px 0 0}.photo-grid figure{margin:0}
+.photo-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}.photo-grid figcaption{margin-top:8px;font-weight:600}
+
+/* Boston extras */
+.mp-picks .grid{gap:0}.mp-picks .mp-card{display:flex;flex-direction:column;gap:12px;padding:30px 26px;border-left:3px dotted #fff}
+.mp-card h3{margin:0;font-size:27px;line-height:1.05;font-stretch:78%}.mp-card p{margin:0}.mp-card .mp-price{font-weight:700}.mp-card .mp-price,.mp-card .mp-best strong{color:var(--ink)}
+.mp-disc,.mp-help{font-size:15px;color:var(--soft)}.mp-card .mp-best,.mp-card .mp-disc{color:var(--soft)}.mp-card .button{text-align:center}.section .mp-help{margin:18px 0 0;max-width:50em}.mp-card a:not(.button){text-decoration:underline}
+.mp-card .button{margin-top:auto}.mp-tag{align-self:start;padding:6px 10px;background:var(--foil);color:var(--ink);font-weight:700;font-size:15px}.mp-tag.soft{background:#fff}
+.compare{background:none}.compare th,.compare td{padding:18px 16px 18px 0;border:0;border-bottom:2px solid var(--ink);vertical-align:top}.compare th{background:none;font-size:16px}
+.compare .button{padding:10px 16px;min-height:44px;white-space:nowrap}
+.button.alt{background:var(--ink)}.button.secondary{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.button.secondary:hover{color:#fff}
+.disclosure{padding:0;margin-top:22px;border:0;border-radius:0;background:none;color:var(--soft);font-size:15px}.disclosure a{text-decoration:underline}.footer .disclosure,.footer p{color:#d5d1ea}
+.mp-bar{display:none}
+@media(max-width:950px){.split,.under-ticket{grid-template-columns:minmax(0,1fr)!important}.copy .attr-list{grid-template-columns:repeat(2,minmax(0,1fr))}.mp-picks .grid{grid-template-columns:minmax(0,1fr);gap:14px}.mp-picks .mp-card{border-left:0}.count{position:static}}
+@media(max-width:700px){
+.torn-ticket{height:min(48svh,380px)}.torn-ticket .half{width:100%}
+.hero .gap{display:flex;position:relative;z-index:1;margin-top:20px}
+.copy .attr-list,.photo-grid{grid-template-columns:minmax(0,1fr)}.attr-list li{border-left:0}
+.compare,.compare tbody,.compare tr,.compare td{display:block}.compare thead{display:none}.compare tr{padding:18px 0;border-bottom:2px solid var(--ink)}.compare td{padding:4px 0;border:0}.compare td:last-child{padding-top:12px}
+}
+@media(max-width:640px){body:has(.mp-bar){padding-bottom:84px}.mp-bar{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:2px solid var(--ink)}.mp-bar-t{flex:1;min-width:0;font-size:15px;line-height:1.3}.mp-bar-t b{display:block}.mp-bar-t a{color:var(--soft);text-decoration:underline}.mp-bar .button{padding:11px 16px;white-space:nowrap}}
+.tt{position:relative}
