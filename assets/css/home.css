@@ -207,3 +207,4 @@ mask:radial-gradient(circle 14px at 0 0,#0000 97%,#000 100%) left top/51% 51% no
 .cp-go{display:flex;flex-direction:column;justify-content:center;border-left:3px dotted #fff}.cp-go b{display:block;font:800 34px/1.1 Anybody,sans-serif;font-stretch:80%}
 .citypass .button{background:#fff;color:var(--ink);text-align:center}.citypass .button:hover{background:var(--ink);color:#fff}.cp-go .tiqets-note{margin:14px 0 0;font-size:15px}.citypass a:not(.button){color:inherit;text-decoration:underline}.citypass :focus-visible{outline-color:#fff}
 @media(max-width:800px){.citypass{grid-template-columns:minmax(0,1fr)}.citypass>div{padding:28px 30px}.cp-go{border-left:0;border-top:3px dotted #fff}}
+.copy .citypass .spots{padding:0}.copy .citypass .tiqets-note{margin:14px 0 0}.photo-grid+.citypass{margin-top:44px}.copy .sheets-one+p a{text-decoration:underline}
