@@ -50,7 +50,7 @@
     cur = i; torn = busy = false; const c = C[i];
     stage.classList.remove("torn"); stub.className = "half stub"; stub.style.transform = ""; stub.style.opacity = ""; stub.style.visibility = "";
     root.style.setProperty("--hue", c.h); root.style.setProperty("--on", c.t);
-    document.querySelectorAll(".sheet img").forEach(m => m.src = pic(c));
+    document.querySelectorAll(".sheet img").forEach(m => { m.src = pic(c); m.alt = $(`.slot[data-city="${c.id}"]`).dataset.alt; });
     $(".name").textContent = c.n; $(".stub .print b").textContent = c.n; $(".what").textContent = c.w;
     $(".gap strong").textContent = `${c.n} is yours.`; $(".gap a").href = c.id; $(".gap a").textContent = `Open the ${c.n} guide`;
     $(".do .act").textContent = "Tear it off";
